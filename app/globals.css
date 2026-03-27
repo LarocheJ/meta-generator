@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Light theme (default) ── */
+:root {
+  --bg:      #f7f7f5;
+  --surface: #ffffff;
+  --surface2: #f0f0ec;
+  --border:  #e2e2dc;
+  --text:    #1a1a18;
+  --muted:   #8a8a82;
+  --accent:  #5a7a1e;
+  --accent-bg: #eef5d8;
+  --chip-bg: #eef5d8;
+  --chip-border: #d4e8a0;
+  --chip-text: #4a6618;
+  --skeleton-a: #ebebе7;
+  --skeleton-b: #e0e0db;
+  --glow: rgba(140, 180, 40, 0.08);
+  --footer: #c8c8c0;
+}
+
+/* ── Dark theme ── */
+.dark {
+  --bg:      #0a0a0a;
+  --surface: #111111;
+  --surface2: #161616;
+  --border:  #242424;
+  --text:    #e8e8e4;
+  --muted:   #666660;
+  --accent:  #d4f57a;
+  --accent-bg: #1e2a0a;
+  --chip-bg: #1a2208;
+  --chip-border: #2e3d10;
+  --chip-text: #d4f57a;
+  --skeleton-a: #161616;
+  --skeleton-b: #1e1e1e;
+  --glow: rgba(212, 245, 122, 0.05);
+  --footer: #282822;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
